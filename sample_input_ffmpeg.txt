@@ -1,0 +1,7 @@
+file 'D:/vidnapai/user_uploads/0919e826-8b0f-11f0-9d3e-14857f5bcdb7/1.jpg'
+duration 1
+file 'D:/vidnapai/user_uploads/0919e826-8b0f-11f0-9d3e-14857f5bcdb7/2.jpg'
+duration 1
+file 'D:/vidnapai/user_uploads/0919e826-8b0f-11f0-9d3e-14857f5bcdb7/3.jpg'
+duration 1
+

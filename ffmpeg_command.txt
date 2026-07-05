@@ -1,0 +1,4 @@
+ffmpeg -f concat -safe 0 -i D:/vidnapai/user_uploads/456bd3d3-8e54-11f0-8164-14857f5bcdb7/input.txt -i D:/vidnapai/user_uploads/456bd3d3-8e54-11f0-8164-14857f5bcdb7/audio.mp3 -vf "scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2:black" -c:v libx264 -c:a aac -shortest -r 30 -pix_fmt yuv420p D:/vidnapai/static/reels/456bd3d3-8e54-11f0-8164-14857f5bcdb7.mp4
+
+
+
